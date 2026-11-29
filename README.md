@@ -40,3 +40,6 @@ Git and GitHub
 
 1. ~~image file attatchment feature~~
 
+# Video link
+
+<https://youtu.be/A0Se_AidQA0>
